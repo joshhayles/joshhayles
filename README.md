@@ -1,6 +1,6 @@
 # Hey, I'm Josh
 
-I'm a Solutions Engineer II at [Datadog](https://www.datadoghq.com/), focused on Kubernetes, containers, and cloud infrastructure. I got into tech at 40 through Flatiron School's software engineering bootcamp. Before that, I spent 15 years in real estate — that background ended up shaping what I build.
+I'm a Solutions Engineer II at [Datadog](https://www.datadoghq.com/), focused on Bits AI, MCP, cloud, containers, and AI Observability. I got into tech at 40 through Flatiron School's software engineering bootcamp. Before that, I spent 15 years in real estate — that background ended up shaping what I build.
 
 ---
 
